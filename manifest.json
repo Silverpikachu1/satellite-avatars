@@ -1,0 +1,83 @@
+{
+  "satellites": [
+    {
+      "name": "Cypher",
+      "emoji": "⚡",
+      "role": "Main agent",
+      "description": "Cyberpunk hacker, sharp, technical",
+      "palette": "Electric blue, lightning white",
+      "symbol": "Lightning bolt circuit",
+      "filename": "cypher.png"
+    },
+    {
+      "name": "Edison",
+      "emoji": "💡",
+      "role": "Developer",
+      "description": "Inventor, tinkerer, code-focused",
+      "palette": "Bright yellow, warm white",
+      "symbol": "Lightbulb with circuit filament",
+      "filename": "edison.png"
+    },
+    {
+      "name": "Pythagoras",
+      "emoji": "🔢",
+      "role": "Operations",
+      "description": "Mathematician, precision, infrastructure",
+      "palette": "Cool blue, white",
+      "symbol": "Geometric grid and circuit pathways",
+      "filename": "pythagoras.png"
+    },
+    {
+      "name": "Atlas",
+      "emoji": "🪨",
+      "role": "Maker",
+      "description": "Titan, physical strength, production",
+      "palette": "Orange, teal",
+      "symbol": "Soldering iron with gear elements",
+      "filename": "atlas.png"
+    },
+    {
+      "name": "Daedalus",
+      "emoji": "🔨",
+      "role": "House projects",
+      "description": "Master craftsman, practical problem-solver",
+      "palette": "Warm amber, brown, white",
+      "symbol": "Hammer and blueprint",
+      "filename": "daedalus.png"
+    },
+    {
+      "name": "Midas",
+      "emoji": "👑",
+      "role": "Finance",
+      "description": "Wealth analyst, golden touch, market forecaster",
+      "palette": "Rich gold, yellow, white",
+      "symbol": "Crown with gemstone jewel",
+      "filename": "midas.png"
+    },
+    {
+      "name": "Shaka",
+      "emoji": "📚",
+      "role": "Research",
+      "description": "Scholar, knowledge-seeker, analytical",
+      "palette": "Deep purple, indigo, white",
+      "symbol": "Open book with knowledge pathways",
+      "filename": "shaka.png"
+    },
+    {
+      "name": "Lilith",
+      "emoji": "🖤",
+      "role": "Business (hibernated)",
+      "description": "Dark aesthetic, strategic, mysterious",
+      "palette": "Deep black, dark purple, silver",
+      "symbol": "Crescent moon eclipse",
+      "filename": "lilith.png"
+    }
+  ],
+  "metadata": {
+    "created": "2026-03-10",
+    "format": "PNG",
+    "resolution": "1024x1024",
+    "style": "Minimalist cyberpunk technical illustration",
+    "generator": "Gemini 3 Pro Image (nano-banana-pro)"
+  }
+}
